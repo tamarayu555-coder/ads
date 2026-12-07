@@ -14,7 +14,7 @@ import pandas as pd
 from scipy.stats import chi2_contingency
 
 BASE = Path(__file__).parent
-DATA_DIR = BASE / "data"
+DATA_DIR = BASE
 RESULTS_DIR = BASE / "results"
 
 TABLES = ["Transaction", "User", "Item", "Mode", "Type", "Continent", "Region", "Country", "City"]
